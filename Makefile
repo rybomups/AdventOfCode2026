@@ -10,8 +10,8 @@ BUILD_DIR = build
 FILE_TEMPLATE = file_template.$(BASE_EXT)
 SOURCE_FILE = $(BASE_DIR)/day$(DAY)_p$(PART)
 SOURCE_FILE_P1 = $(BASE_DIR)/day$(DAY)_p1
-INPUT_FILE = $(BASE_DIR)/day$(DAY).txt
-INPUT_FILE_WARMUP = $(BASE_DIR)/day$(DAY)_warmup.txt
+INPUT_FILE = $(BASE_DIR)/input.txt
+INPUT_FILE_WARMUP = $(BASE_DIR)/warmup.txt
 
 ENV_FILE = .env
 FETCH_INPUT_SCRIPT = fetchInput.js
