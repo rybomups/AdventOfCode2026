@@ -15,7 +15,7 @@ day_program f = do
 -- ====================================
 
 frequencies :: (Ord a) => [a] -> [(a, Int)]
-frequencies = map (\xs -> (head xs, length xs)) . group . sort
+frequencies = map (\xs -> (xs !! 0, length xs)) . group . sort
 
 -- ====================================
 
