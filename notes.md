@@ -23,3 +23,11 @@ Upon further reflection part 2 is just asking for a sort which would be signific
 With strong typing this sort would be trivial.
 This modified approach is implimented in [day2_p2_rev.hs](days/day2/day2_p2_rev.hs)
 
+## Day 3
+
+*Difficulty: ★★☆☆☆*
+
+Part 1 was not terrible to check every possible location in reasonable time.
+
+Part 2 checking every possible location and orentation took quite awhile. I'm sure there has to be a better method but I can not think of one at the moment.
+
