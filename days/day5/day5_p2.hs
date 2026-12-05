@@ -59,7 +59,7 @@ getReachableValues set buts i
                                           $ safeExecButton but
           -- Cap the max place values to 4
           safeExecButton :: Button -> Int
-          safeExecButton  b = let i' = execButton i b
+          safeExecButton b = let i' = execButton i b
                               in if (i' `div` 10000) > 0 then i else i'
 
 replace :: Char -> Char -> String -> String

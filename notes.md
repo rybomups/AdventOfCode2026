@@ -86,7 +86,7 @@ Given a set of special buttons on a microwave, how many values can you reach wit
 
 Advanced parsing seems to be tricky in Haskell. I'll look into that.
 
-For part 1 there are few enough combinations up to length 3 that I tried them all the deduped and sumed.
+For part 1, there are few enough combinations up to length 3 that I tried them all then deduped and sumed.
 
-For part 2 I expressed the application of buttons recursively and didn't preceede with any brances that the value had already been seen, recording all seen values to be summed. I had difficulty expressing the recursive function.
+For part 2, I expressed the application of buttons recursively and didn't preceede with any branches that the value had already been seen, recording all seen values to be summed. I had difficulty expressing the recursive function.
 
