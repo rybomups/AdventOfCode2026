@@ -64,11 +64,29 @@ I suspect this compute time came due to haskell indexing being slow.
 
 ### Description:
 
-Given a list of color sequences incuding wildcards find length of the smallest sequence that could be cycled to equal the given sequence. Part 2 asks to treat the list of sequences as one big sequence.
+Given a list of color sequences, incuding wildcards, find length of the smallest sequence that could be cycled to equal the given sequence. Part 2 asks to treat the list of sequences as one big sequence.
 
 ### Notes:
 
 Part 1 had some interesting list reshaping to check every nth color, but quite simple otherwise.
 
 Part 2 didn't introduce anything else or throw any wrenches, can still use the same functions as before.
+
+## Day 5: Rhythmic Factory
+
+**Type: State space analysis**
+
+*Difficulty: ★★★☆☆*
+
+### Description:
+
+Given a set of special buttons on a microwave, how many values can you reach with at most 3 button presses. Part 2 unbounded the cap on how many buttons could be pressed, but constrained the buttons to only work if the result is no more than 4 digits long.
+
+### Notes:
+
+Advanced parsing seems to be tricky in Haskell. I'll look into that.
+
+For part 1 there are few enough combinations up to length 3 that I tried them all the deduped and sumed.
+
+For part 2 I expressed the application of buttons recursively and didn't preceede with any brances that the value had already been seen, recording all seen values to be summed. I had difficulty expressing the recursive function.
 
