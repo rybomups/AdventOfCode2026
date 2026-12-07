@@ -90,3 +90,24 @@ For part 1, there are few enough combinations up to length 3 that I tried them a
 
 For part 2, I expressed the application of buttons recursively and didn't preceede with any branches that the value had already been seen, recording all seen values to be summed. I had difficulty expressing the recursive function.
 
+## Day 6: Obscured Airfield
+
+**Type: Graph**
+
+*Difficulty: ★★★★☆*
+
+### Description:
+
+Given an adjacency list of a square shaped graph find the center-most value. For part 2, given coordinates of 3 nodes, find the coordinates of node `2026`.
+
+### Notes:
+
+For part 1, we can parse the singly linked adjacency list into a doubly linked adjacency list, then compute the distances from the edge for every node. Our answer has the highest distance. This took me some trouble to impliment.
+
+For part 2, the intersection of the coords that are the coorisponding manhatten distance from each of the given coordinates should be the requested node.
+This method does not produce enough information to solve this part, it gives 9 answers since the three points are not positioned correctly to triangulate.
+You need to compute more reference points from the few that are given.
+
+This problem took me too long and much difficulty to figure out.
+
+
