@@ -10,7 +10,9 @@ I will be taking notes here on each of the puzzles their style and overall dffic
 
 ### Description:
 
-Given a list of IDs, find the product of the 3 most common. Part 2 asks for the 3 least common.
+Given a list of IDs, find the product of the 3 most common.
+
+Part 2 asks for the 3 least common.
 
 ### Notes:
 
@@ -24,7 +26,9 @@ Simple just find frequencies and order them.
 
 ### Description:
 
-Given a repeating candyland board and a color sequence (a program) to traverse, how far does the sequence take you. Part 2 asks you to rearrange the sequence for most distance.
+Given a repeating candyland board and a color sequence (a program) to traverse, how far does the sequence take you.
+
+Part 2 asks you to rearrange the sequence for most distance.
 
 ### Notes:
 
@@ -47,7 +51,9 @@ This modified approach is implimented in [day2_p2_rev.hs](days/day2/day2_p2_rev.
 
 ### Description:
 
-Given a grid of points find count of axis aligned squares. Part 2 allows all rotations of squares.
+Given a grid of points find count of axis aligned squares.
+
+Part 2 allows all rotations of squares.
 
 ### Notes:
 
@@ -64,7 +70,9 @@ I suspect this compute time came due to haskell indexing being slow.
 
 ### Description:
 
-Given a list of color sequences, incuding wildcards, find length of the smallest sequence that could be cycled to equal the given sequence. Part 2 asks to treat the list of sequences as one big sequence.
+Given a list of color sequences, incuding wildcards, find length of the smallest sequence that could be cycled to equal the given sequence.
+
+Part 2 asks to treat the list of sequences as one big sequence.
 
 ### Notes:
 
@@ -80,7 +88,9 @@ Part 2 didn't introduce anything else or throw any wrenches, can still use the s
 
 ### Description:
 
-Given a set of special buttons on a microwave, how many values can you reach with at most 3 button presses. Part 2 unbounded the cap on how many buttons could be pressed, but constrained the buttons to only work if the result is no more than 4 digits long.
+Given a set of special buttons on a microwave, how many values can you reach with at most 3 button presses.
+
+Part 2 unbounded the cap on how many buttons could be pressed, but constrained the buttons to only work if the result is no more than 4 digits long.
 
 ### Notes:
 
@@ -98,7 +108,9 @@ For part 2, I expressed the application of buttons recursively and didn't precee
 
 ### Description:
 
-Given an adjacency list of a square shaped graph find the center-most value. For part 2, given coordinates of 3 nodes, find the coordinates of node `2026`.
+Given an adjacency list of a square shaped graph find the center-most value.
+
+For part 2, given coordinates of 3 nodes, find the coordinates of node `2026`.
 
 ### Notes:
 
@@ -110,4 +122,22 @@ You need to compute more reference points from the few that are given.
 
 This problem took me too long and much difficulty to figure out.
 
+## Day 7: Lava Flows
+
+**Type: Constraint Solving**
+
+*Difficulty: ★★★★☆*
+
+### Description:
+
+Given a list of relatively determined locations find the coordinate of the location named `SHOVEL`.
+
+Part 2 asks for the coordinate of `X`
+
+### Notes:
+
+Part 1 seems to be mostly a parsing problem, once a nice map and arithmetic data type are established the actual computation is just a simple recursive function. I had little difficulty implimenting.
+
+Part 2 has a interesting case as it requires locations that are not directly defined, so something needs to be implimented to take advantage of implicit definitions.
+I am resigning completion of part 2 for now, it has proved more difficult than anticipated. It will be revisited.
 
