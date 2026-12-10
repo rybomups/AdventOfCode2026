@@ -1,7 +1,5 @@
 import System.Environment (getArgs, getProgName)
 import System.Directory (doesFileExist)
-import Data.List (find)
-import Data.Maybe (fromMaybe)
 
 -- ====================================
 
@@ -13,9 +11,10 @@ day_program f = do
     let (seed, passStart, passLen) = parseInput f
     let (idxStart, idxEnd) = (passStart - 1 + passOff, passStart + passLen - 2 + passOff)
 
+    -- let ans = map (findBin (length seed)) [0..20]
     let ans = map (determineChar seed) [idxStart..idxEnd]
 
-    putStrLn $ "The password is " ++ ans
+    putStrLn $ "The password is " ++ show ans
 
     return ()
 
@@ -30,11 +29,11 @@ parseInput s = let l = lines s
           parsePass str = read $ words str !! 2
 
 -- Finds the step number that a given index is from
--- This is brute forced making it slow. Need to find a math way of determining
+-- Nasty expression, I'm sorry
 findBin :: Int -> Integer -> Integer
-findBin n i = fromMaybe (-1)
-            $ find (\k -> findBaseOfBin n k > i)
-              [0..]
+findBin n i 
+    | i < toInteger n = 0
+    | otherwise = ceiling ((-1 + sqrt (fromIntegral (1 + 8 * (i - toInteger n + 1)))) / 2 :: Double)
 
 findBaseOfBin :: Int -> Integer -> Integer
 findBaseOfBin n k = toInteger n + k * (k + 1) `div` 2

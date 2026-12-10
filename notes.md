@@ -157,7 +157,5 @@ For part 2, offset the substring 100 trillion places
 
 It was pretty obvious this would be one of the questions you will need to do by not doing the literal expansion, so I worked out some math and then implimented it. I sought to determine the orgin of a given index character, an operation I could repeat until the index is within the seed. This approach worked well.
 
-Since I planned for the twist that I knew was going to come, only minor modifications needed to be made to accommodate larger numbers for part 2.
-
-The function `findBin` could probably be improved as it is probably the bottleneck for computation time.
+Since I planned for the twist that I knew was going to come, only minor modifications needed to be made to accommodate larger numbers for part 2. The function `findBin` was improved for part 2 since it was brute forcing the computation and it was making the program really slow.
 
