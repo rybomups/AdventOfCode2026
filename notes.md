@@ -141,3 +141,23 @@ Part 1 seems to be mostly a parsing problem, once a nice map and arithmetic data
 Part 2 has a interesting case as it requires locations that are not directly defined, so something needs to be implimented to take advantage of implicit definitions.
 I am resigning completion of part 2 for now, it has proved more difficult than anticipated. It will be revisited.
 
+## Day 8: Word Pass
+
+**Type: String Expansion Math Puzzle**
+
+*Difficulty: ★★☆☆☆*
+
+### Description:
+
+Given a seed string and rules for expanding it, compute a requested substring.
+
+For part 2, offset the substring 100 trillion places
+
+### Notes:
+
+It was pretty obvious this would be one of the questions you will need to do by not doing the literal expansion, so I worked out some math and then implimented it. I sought to determine the orgin of a given index character, an operation I could repeat until the index is within the seed. This approach worked well.
+
+Since I planned for the twist that I knew was going to come, only minor modifications needed to be made to accommodate larger numbers for part 2.
+
+The function `findBin` could probably be improved as it is probably the bottleneck for computation time.
+
