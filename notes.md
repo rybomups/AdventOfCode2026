@@ -159,3 +159,21 @@ It was pretty obvious this would be one of the questions you will need to do by 
 
 Since I planned for the twist that I knew was going to come, only minor modifications needed to be made to accommodate larger numbers for part 2. The function `findBin` was improved for part 2 since it was brute forcing the computation and it was making the program really slow.
 
+## Day 9: Peaceful Parlor
+
+**Type: Sudoku**
+
+*Difficulty: ★★★☆☆*
+
+### Description:
+
+Given a damaged circuit board, determine as many missing traces as you can. What is the score of the partially repaired board?
+
+For part 2, repair the board such that the traces form a single loop. What is the score of the complete board?
+
+### Notes:
+
+I decided what each tile should become based on its neighbors then continued until no more changes were possible.
+
+I'll come back to part 2.
+
