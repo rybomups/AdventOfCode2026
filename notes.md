@@ -177,3 +177,21 @@ I decided what each tile should become based on its neighbors then continued unt
 
 I'll come back to part 2.
 
+## Day 10: Icy Expanse
+
+**Type: Maze Solving**
+
+*Difficulty: ★★★★☆*
+
+### Description:
+
+Given a sequence of mazes determine the minimum number of moves to get every robot in the maze to saftey, then find the product of all the mazes.
+
+For part 2, all the robots in the same maze move at the same time in a instructed direction. What is the product of the minimum number of moves to solve each maze.
+
+### Notes:
+
+Once all the mazes are strongly typed and all starting points are recorded, they can all be solved with bfs and the score recorded.
+
+I'll come back to part 2.
+
