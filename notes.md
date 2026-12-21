@@ -195,3 +195,21 @@ Once all the mazes are strongly typed and all starting points are recorded, they
 
 I'll come back to part 2.
 
+## Day 11: Sprawling Warehouse
+
+**Type: Interpreter**
+
+*Difficulty: ★★☆☆☆*
+
+### Description:
+
+Given a one register program, what is the state of the register after running the program seeding the value of `2026`?
+
+For part 2, how many numbers, when run through the program, produce `2026`?
+
+### Notes:
+
+Just write an interpreter.
+
+Reversing the program should yeild all the answers. New numbers are produced when a number approaching a conditional fails the condition but the number produced by the reversed op should pass. Original approach took too long optimization nessassary.
+
